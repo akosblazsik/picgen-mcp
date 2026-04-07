@@ -1,0 +1,8 @@
+dist/
+node_modules/
+*.plugin
+.DS_Store
+.env
+.env.local
+plugin/server/
+run-claude.sh

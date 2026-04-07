@@ -1,0 +1,9 @@
+{
+  "name": "picgen",
+  "version": "0.1.0",
+  "description": "Generate and edit images via OpenAI, Gemini/Imagen, or Midjourney from inside Claude Code.",
+  "author": {
+    "name": "picgen-mcp"
+  },
+  "license": "MIT"
+}

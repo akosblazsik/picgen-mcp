@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "picgen": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/index.mjs"],
+      "env": {
+        "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+        "GEMINI_API_KEY": "${GEMINI_API_KEY}",
+        "GOOGLE_API_KEY": "${GOOGLE_API_KEY}",
+        "MIDJOURNEY_API_KEY": "${MIDJOURNEY_API_KEY}",
+        "PICGEN_OUTPUT_DIR": "${PICGEN_OUTPUT_DIR}",
+        "PICGEN_DEFAULT_PROVIDER": "${PICGEN_DEFAULT_PROVIDER}",
+        "PICGEN_OPENAI_MODEL": "${PICGEN_OPENAI_MODEL}",
+        "PICGEN_GEMINI_MODEL": "${PICGEN_GEMINI_MODEL}",
+        "PICGEN_LOG_LEVEL": "${PICGEN_LOG_LEVEL}",
+        "PICGEN_MAX_CONCURRENCY": "${PICGEN_MAX_CONCURRENCY}",
+        "PICGEN_LEDGER_FILE": "${PICGEN_LEDGER_FILE}"
+      }
+    }
+  }
+}
